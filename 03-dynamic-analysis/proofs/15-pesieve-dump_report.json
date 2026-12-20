@@ -1,0 +1,28 @@
+ {
+  "pid" : 2044,
+  "output_dir" : "process_2044",
+  "dumped" : 
+  {
+   "total" : 2,
+   "dumped" : 2
+  },
+  "dumps" : [
+   {
+    "module" : "400000",
+    "module_size" : "30000",
+    "dump_file" : "400000.RegSvcs.exe",
+    "dump_mode" : "UNMAPPED",
+    "is_shellcode" : 0,
+    "status" : 1
+   },
+   {
+    "module" : "743e0000",
+    "module_size" : "7bc000",
+    "dump_file" : "743e0000.clr.dll",
+    "tags_file" : "743e0000.clr.dll.tag",
+    "dump_mode" : "REALIGNED",
+    "is_shellcode" : 0,
+    "status" : 1
+   }
+  ]
+ }
