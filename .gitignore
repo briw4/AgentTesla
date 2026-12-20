@@ -1,0 +1,17 @@
+# Never commit malware or raw captures
+*.exe
+*.dll
+*.bin
+*.zip
+*.7z
+*.rar
+*.pcap
+*.pcapng
+*.pml
+*.PML
+*.evtx
+*.dmp
+
+# Local Obsidian vault settings
+.obsidian/
+__pycache__/
