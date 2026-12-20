@@ -22,7 +22,7 @@ A fake PDF starts a packed .NET loader that waits 37 seconds, tells Defender to 
 
 ## Key findings
 
-| #   | Finding                                                                                                        | Proven by                                          |
+|    | Finding                                                                                                        | Proven by                                          |
 | --- | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
 | 1   | The file is a **4-stage loader**: the real malware only appears in memory.                                     | dnSpyEx (static)                                   |
 | 2   | It **waits 37.5 s** before doing anything, to get past sandboxes.                                              | `Thread.Sleep(37529)` in code + 42 s gap in Sysmon |
