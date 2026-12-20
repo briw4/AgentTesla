@@ -3,26 +3,20 @@
 Static, dynamic and network analysis of an **Agent Tesla** sample (a .NET password stealer), done in an isolated lab.
 Every finding below points to a screenshot or log that proves it.
 
-**Lab:**
+
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?logo=virtualbox&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
 ![REMnux](https://img.shields.io/badge/REMnux-2E3440)
 ![INetSim](https://img.shields.io/badge/INetSim-2E3440)
 ![Windows 10](https://img.shields.io/badge/Windows_10-0078D6?logo=windows&logoColor=white)
-
-**Static:**
 ![dnSpyEx](https://img.shields.io/badge/dnSpyEx-512BD4?logo=dotnet&logoColor=white)
 ![CAPA](https://img.shields.io/badge/CAPA-B22222)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white)
-
-**Dynamic:**
 ![Sysmon](https://img.shields.io/badge/Sysmon-0078D6)
 ![Procmon](https://img.shields.io/badge/Procmon-0078D6)
 ![Regshot](https://img.shields.io/badge/Regshot-0078D6)
 ![pe-sieve](https://img.shields.io/badge/pe--sieve-B22222)
-
-**Network:**
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
 ![tcpdump](https://img.shields.io/badge/tcpdump-2E3440)
 
