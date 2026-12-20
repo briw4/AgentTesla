@@ -1,9 +1,5 @@
 # AgentTesla-Malware
-
-Static, dynamic and network analysis of an **Agent Tesla** sample (a .NET password stealer), done in an isolated lab.
-Every finding below points to a screenshot or log that proves it.
-
-
+- - -
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?logo=virtualbox&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
 ![REMnux](https://img.shields.io/badge/REMnux-2E3440)
@@ -19,6 +15,8 @@ Every finding below points to a screenshot or log that proves it.
 ![pe-sieve](https://img.shields.io/badge/pe--sieve-B22222)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
 ![tcpdump](https://img.shields.io/badge/tcpdump-2E3440)
+Static, dynamic and network analysis of an **Agent Tesla** sample (a .NET password stealer), done in an isolated lab.
+Every finding below points to a screenshot or log that proves it.
 
 ## Repository map
 
