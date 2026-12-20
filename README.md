@@ -15,7 +15,7 @@ Every finding below points to a screenshot or log that proves it.
 | MD5       | `a4630655240e626711a0f8da0632faa2`                                 |
 | SHA-1     | `d78c7254d8a950e7949c3c6688a2e0d3ca5f7ae7`                         |
 
-## What it does, in one sentence
+## What it does
 A fake PDF starts a packed .NET loader that waits 37 seconds, tells Defender to ignore it, copies itself and creates a scheduled task to restart at every logon, hides its real code inside the legitimate Microsoft program `RegSvcs.exe`, steals saved passwords, and emails them to the attacker.
 
 ![Attack flow](diagrams/05-attack-flow.svg)
