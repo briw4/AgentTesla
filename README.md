@@ -3,6 +3,17 @@
 Static, dynamic and network analysis of an **Agent Tesla** sample (a .NET password stealer), done in an isolated lab.
 Every finding below points to a screenshot or log that proves it.
 
+## Repository map
+
+| Folder                                        | Content                                                                                       |
+| --------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| [02-static-analysis](02-static-analysis/)     | Identification, the 4 stages, the 37 s wait, decrypting the malware's config                  |
+| [03-dynamic-analysis](03-dynamic-analysis/)   | What it did when run: processes, evasion, persistence, injection, credential theft            |
+| [04-network-analysis](04-network-analysis/)   | Wireshark/PCAP and the fake mail server: ipify, then SMTP exfiltration                        |
+| [05-findings-and-iocs](05-findings-and-iocs/) | Static ↔ dynamic correlation, IOCs, MITRE ATT&CK, detection advice                            |
+| [diagrams](diagrams/)                         | Summary diagrams: `.svg` to view, `.excalidraw` to edit on excalidraw.com                     |
+| [tools](#tools)                               | My analysis scripts (see below)                                                               |
+
 ## The sample
 
 | Field     | Value                                                              |
@@ -33,17 +44,6 @@ A fake PDF starts a packed .NET loader that waits 37 seconds, tells Defender to 
 | 7   | It **steals passwords** from Edge and the Windows Credential Manager, and checks ~40 other apps, in 0.24 s.    | Procmon                                            |
 | 8   | It **emails the stolen data** over SMTP (port 587, no encryption), only when it finds credentials.             | Fake mail server (INetSim)                         |
 | 9   | Keylogger, clipboard and screenshot modules exist in the code but are **switched off** in this config.         | Decrypted config + 25 min test                     |
-
-## Repository map
-
-| Folder                                        | Content                                                                                       |
-| --------------------------------------------- | --------------------------------------------------------------------------------------------- |
-| [02-static-analysis](02-static-analysis/)     | Identification, the 4 stages, the 37 s wait, decrypting the malware's config                  |
-| [03-dynamic-analysis](03-dynamic-analysis/)   | What it did when run: processes, evasion, persistence, injection, credential theft            |
-| [04-network-analysis](04-network-analysis/)   | Wireshark/PCAP and the fake mail server: ipify, then SMTP exfiltration                        |
-| [05-findings-and-iocs](05-findings-and-iocs/) | Static ↔ dynamic correlation, IOCs, MITRE ATT&CK, detection advice                            |
-| [diagrams](diagrams/)                         | Summary diagrams: `.svg` to view, `.excalidraw` to edit on excalidraw.com                     |
-| [tools](#tools)                               | My analysis scripts (see below)                                                               |
 
 ## Lab setup
 The sample was only ever run inside an isolated Windows VM. Everything it tried to reach on "the Internet" was actually a fake server (INetSim).
