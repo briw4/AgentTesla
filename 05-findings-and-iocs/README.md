@@ -1,6 +1,6 @@
 # 05 · Findings, IOCs and MITRE ATT&CK
 
-## Static ↔ dynamic correlation
+## Static/dynamic correlation
 A finding is strongest when the code (static) and the behaviour (dynamic) agree.
 
 ### Confirmed
