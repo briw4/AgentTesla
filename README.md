@@ -3,11 +3,6 @@
 Static, dynamic and network analysis of an **Agent Tesla** sample (a .NET password stealer), done in an isolated lab.
 Every finding below points to a screenshot or log that proves it.
 
-> [!WARNING]
-> This repository contains **no malware**: no sample, no dump, no raw PCAP.
-> Only screenshots, hashes, defanged indicators (`[.]`, `hxxp`) and my own analysis scripts.
-> The attacker's SMTP password was captured in the lab but is **masked everywhere**.
-
 ## The sample
 
 | Field     | Value                                                              |
