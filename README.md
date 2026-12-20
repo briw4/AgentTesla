@@ -1,5 +1,5 @@
 # AgentTesla-Malware
-- - -
+
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?logo=virtualbox&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
 ![REMnux](https://img.shields.io/badge/REMnux-2E3440)
