@@ -1,4 +1,3 @@
-# Never commit malware or raw captures
 *.exe
 *.dll
 *.bin
@@ -11,7 +10,5 @@
 *.PML
 *.evtx
 *.dmp
-
-# Local Obsidian vault settings
 .obsidian/
 __pycache__/
